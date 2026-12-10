@@ -55,7 +55,7 @@ Minecraft Fabric 模组 | 实时追踪玩家挖掘方块数量 | 自动更新计
 ### 迁移步骤
 
 1. **停止服务器**，避免迁移期间数据继续写入。
-2. **备份旧数据目录**，通常是 `server/config/digging_leaderboard`，建议整个目录复制一份。
+2. **备份旧数据目录**，通常是 `server/config/diggingLeaderboard`，建议整个目录复制一份。
 3. 将 [convert_to_new_players.ps1](https://github.com/iL6hua/Minecraft-Digging-Leaderboard/blob/main/convert_to_new_players.ps1) 下载到旧数据目录，与 `playersMineRecords.json`、`playersUuidToName.json` 放在同一文件夹。
 4. 在该目录打开 PowerShell，执行：
 
